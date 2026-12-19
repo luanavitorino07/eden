@@ -37,11 +37,11 @@ Este projeto é o Trabalho de Conclusão de Curso (TCC) da Habilitação Técnic
 <br>
 <br>
 <p align="center">
-  <img src="https://edentcc.github.io/images/img-1.jpeg" width="170" alt="Tela do app Éden" />
-  <img src="https://edentcc.github.io/images/img-2.jpeg" width="170" alt="Tela do app Éden" />
-  <img src="https://edentcc.github.io/images/img-3.jpeg" width="170" alt="Tela do app Éden" />
-  <img src="https://edentcc.github.io/images/img-4.jpeg" width="170" alt="Tela do app Éden" />
-  <img src="https://edentcc.github.io/images/img-5.jpeg" width="170" alt="Tela do app Éden" />
+  <img src="https://edentcc.github.io/images/img-1.jpeg" width="150" alt="Tela do app Éden" />
+  <img src="https://edentcc.github.io/images/img-2.jpeg" width="150" alt="Tela do app Éden" />
+  <img src="https://edentcc.github.io/images/img-3.jpeg" width="150" alt="Tela do app Éden" />
+  <img src="https://edentcc.github.io/images/img-4.jpeg" width="150" alt="Tela do app Éden" />
+  <img src="https://edentcc.github.io/images/img-5.jpeg" width="150" alt="Tela do app Éden" />
   <br>
 <br>
 </p>
